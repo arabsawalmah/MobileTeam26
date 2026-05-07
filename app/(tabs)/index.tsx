@@ -1,6 +1,6 @@
 import { StyleSheet } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import ArabPage from "@/src/Screens/ArabPage";
+import NewOrderPage from "@/src/Screens/NewOrderPage";
 
 
 
@@ -8,7 +8,7 @@ import ArabPage from "@/src/Screens/ArabPage";
 export default function HomeScreen() {
   return (
     <SafeAreaView style={styles.container}>
-      <ArabPage/>
+      <NewOrderPage/>
     </SafeAreaView>
   );
 }
